@@ -20,3 +20,4 @@ def factorielle (n:int)->int:
         k=k+1
     return f 
 assert factorielle(3)==14
+print factorielle(5)
