@@ -19,8 +19,7 @@ def factorielle (n:int)->int:
         f=f*k
         k=k+1
     return f 
-assert factorielle(3)==14
-print factorielle(5)
+print (factorielle(5))
 #question : invariant de boucle 
 
 def multiple (n: int ,m :int)->int:
@@ -59,9 +58,7 @@ def somme_cube ( n : int)->int :
     s : int = 0 
     k : int = 1
     while k<=n :
-        while k<=n:
-            s = s + k
-            k = k^3
+        s = s + k**3
         k = k + 1
     return s 
     
