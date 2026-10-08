@@ -61,5 +61,6 @@ def somme_cube ( n : int)->int :
         s = s + k**3
         k = k + 1
     return s 
+assert somme_cube(4)==62
     
 
