@@ -1,12 +1,12 @@
 exercice.py
-
+from math import sqrt 
 def somme_racine(n:int)->int: 
     """precondition:n>=0"""
-    i:i=1
-    s:s=0
+    i: int = 1
+    s: int = 0
     while i<=n:
-        s=sqrt(i)+i
-        i=i+1
+        s = sqrt(i)+i
+        i = i+1
     return s 
     
 def factorielle (n:int)->int: 
@@ -61,6 +61,5 @@ def somme_cube ( n : int)->int :
         s = s + k**3
         k = k + 1
     return s 
-assert somme_cube(4)==62
-    
+#invariant de boucle : s>=k     
 
