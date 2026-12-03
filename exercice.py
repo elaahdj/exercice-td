@@ -61,5 +61,37 @@ def somme_cube ( n : int)->int :
         s = s + k**3
         k = k + 1
     return s 
-#invariant de boucle : s>=k     
+#invariant de boucle : s>=k   
+
+#exercice 5.1 :
+
+def somme_carres (n:int) -> int : 
+    """ précondtions : n > 0 
+    retourne la somme des carrés des nombres entiers inférieur ou égales à n"""
+    n : int 
+    m : int = 0 
+    i : int 
+    for i in range ( 1 : n+1) : 
+        if i <= n : 
+        m = i**2 + i 
+        i = i + 1 
+
+return m 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
