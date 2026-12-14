@@ -44,7 +44,7 @@ def pgcd(a: int,b: int)->int :
     r : int = b 
     temp : int = 0 #variable temporaire gardé sans être écrasée
     while r != 0 : 
-    	temp = q % r #modulo = ce qui reste après la divsion
+     temp = q % r #modulo = ce qui reste après la division
     q = r
     r = temp
     return q 
@@ -155,11 +155,30 @@ def suppression_debut ( c : str , s : str) -> str :
     """retourne la chaîne de caractère après avoir supprimer la première occurence du caractère c"""
     r : str = ''
     d : str
-    for d in s :  
-        if d != c : 
-            r = r + d
+    non_supprime : bool = True
+    for d in s : 
+        if d == c and non_supprime : 
+            non_supprime = False
+        else : 
+            r = r + d 
     return r 
 print (suppression_debut('e','les revenantes'))
+
+#question 2 : 
+
+def suppression_fin ( c : str , s : str) -> str : 
+    """retourne la chaîne de caractère après avoir supprimer la première occurence du caractère c"""
+    r : str = ''
+    d : str
+    non_supprime : bool = True
+    for d in s : 
+        if d == c and non_supprime : 
+            non_supprime = False
+        else : 
+            r = r + d 
+    return r
+
+
 
 
 
